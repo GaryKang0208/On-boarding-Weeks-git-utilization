@@ -14,8 +14,8 @@
 
 ## 브랜치 전략
 - main : 최종 배포 브랜치
-- feature/readme : README 작성
-- feature/git-practice : Git 실습
+- feature/about : members.md 작성
+- feature/skills : skills.md 작성
 
 ## 작업 분담
 - README 작성
